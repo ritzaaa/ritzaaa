@@ -42,11 +42,12 @@
 
 ---
 
-## 📈 GitHub Activity
+## 📈 At a Glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ritzaaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritzaaa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/ritzaaa?style=for-the-badge&logo=github&color=2EA043&label=Followers" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/ritzaaa/PhoneMouse?style=for-the-badge&logo=github&color=E2BC00&label=PhoneMouse%20Stars" alt="PhoneMouse stars" />
+  <img src="https://img.shields.io/github/v/release/ritzaaa/PhoneMouse?style=for-the-badge&logo=github&color=8250DF&label=Latest%20Release" alt="Latest release" />
 </p>
 
 ---
